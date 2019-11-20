@@ -1,0 +1,1 @@
+En esta página se guardarán los respectivos créditos de los diferentes iconos usados en la elaboración de este proyecto.
