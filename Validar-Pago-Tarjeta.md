@@ -462,7 +462,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>Bancolombia</td>
     <td>DINERS CLUB</td>
     <td>Nicolás</td>
-    <td>123456789123456</td>
+    <td>1234567891234567</td>
     <td>02</td>
     <td>23</td>
     <td>104</td>
@@ -474,7 +474,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>BBVA</td>
     <td>VISA</td>
     <td>Miguel</td>
-    <td>123456789012345</td>
+    <td>1234567890123456</td>
     <td>07</td>
     <td>23</td>
     <td>105</td>
@@ -498,7 +498,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>Bancolombia</td>
     <td>DINERS CLUB</td>
     <td>Nicolás</td>
-    <td>123456789123456</td>
+    <td>1234567891234567</td>
     <td>01</td>
     <td>ffffff</td>
     <td>108</td>
@@ -534,7 +534,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>Bancolombia</td>
     <td>DINERS CLUB</td>
     <td>Nicolás</td>
-    <td>123456789123456</td>
+    <td>1234567891234567</td>
     <td>01</td>
     <td>23</td>
     <td>114</td>
@@ -558,7 +558,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>BBVA ES UN BANCO</td>
     <td>VISA</td>
     <td>Miguel</td>
-    <td>123456789012345</td>
+    <td>1234567890123456</td>
     <td>01</td>
     <td>23</td>
     <td>105</td>
