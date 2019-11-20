@@ -1,4 +1,5 @@
 En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
+
 <table>
   <tr>
     <td>verificarNombreBanco</td>
@@ -304,7 +305,7 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>F</td>
     <td>V</td>
   </tr>
-</table>
+</tabl>
 
 Así que, con base en esta función podemos proponer las siguientes **Pruebas Funcionales**:
 
