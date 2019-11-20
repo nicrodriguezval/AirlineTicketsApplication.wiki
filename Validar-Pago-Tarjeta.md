@@ -288,11 +288,29 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
   </tr>
   <tr>
     <td><strong>Resultado</strong></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>F</td>
+    <td>V</td>
+  </tr>
+</table>
+
+Así que, con base en esta función podemos proponer las siguientes **Pruebas Funcionales**:
+
+<table>
+  <tr>
     <td></td>
     <td></td>
     <td></td>
@@ -305,5 +323,4 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td></td>
     <td></td>
   </tr>
-
 </table>
