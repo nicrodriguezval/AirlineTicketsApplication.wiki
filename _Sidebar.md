@@ -1,3 +1,3 @@
-## Paginas Importantes
+## Enlaces Importantes
 ### [[Casos de Prueba]]
 ### [[Referencias]]
