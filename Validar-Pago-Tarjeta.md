@@ -77,12 +77,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
   </tr>
-</table>
-<table>
-  
-  
-  
-
   <tr>
     <td>verificarNumeroTarjeta</td>
     <td> </td>
@@ -159,6 +153,9 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
   </tr>
+</table>
+<table>
+  
   <tr>
     <td>verificarMesExpiracion</td>}
     <td> </td>
