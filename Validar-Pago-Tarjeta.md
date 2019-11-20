@@ -329,7 +329,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>3</td>
     <td>AV Villas</td>
     <td>-Seleccione una opción-</td>
-    <td></td>
+    <td>Karen</td>
     <td>1324354657687980</td>
     <td>11</td>
     <td>23</td>
@@ -337,16 +337,291 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>Por favor ingrese una de las marcas de tarjeta registradas</td>
   </tr>
   <tr>
+    <td>3- Test NombreTitular</td>
+    <td>1</td>
+    <td>AV Villas</td>
+    <td>DINERS CLUB</td>
+    <td>6</td>
+    <td>3827564817263458</td>
+    <td>04</td>
+    <td>27</td>
+    <td>1068</td>
+    <td>Longitud del nombre del titular incorrecta</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>3</td>
+    <td>Bancolombia</td>
+    <td>VISA</td>
+    <td>Adolph Blaine Charles David Earl Frederick Gerald Hubert Irvin</td>
+    <td>3827145809506830</td>
+    <td>09</td>
+    <td>44</td>
+    <td>192</td>
+    <td>Longitud del nombre del titular incorrecta</td>
+  </tr>
+  <tr>
+    <td>3- Test ExistenciaTitular</td>
+    <td>1</td>
+    <td>BBVA</td>
+    <td>VISA</td>
+    <td>Luis Alberto</td>
+    <td>1192662883726048</td>
+    <td>07</td>
+    <td>27</td>
+    <td>111111</td>
+    <td>La persona ingresada no es un titular activo</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>1</td>
+    <td>Banco Popular</td>
+    <td>AMERICAN EXPRESS</td>
+    <td>Alan Brito Delgado</td>
+    <td>7911202484660289</td>
+    <td>05</td>
+    <td>89</td>
+    <td>1234</td>
+    <td>La persona ingresada no es un titular activo</td>
+  </tr>
+  <tr>
+    <td>4- Test VerificarNumeroTarjeta</td>
+    <td>3</td>
+    <td>Bancolombia</td>
+    <td>VISA</td>
+    <td>Fernando Salazar</td>
+    <td>1234</td>
+    <td>07</td>
+    <td>22</td>
+    <td>137</td>
+    <td>Longitud del número de la tarjeta incorrecta</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>2</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD</td>
+    <td>Juan Alberto</td>
+    <td>123098</td>
+    <td>12</td>
+    <td>12</td>
+    <td>777</td>
+    <td>Longitud del número de la tarjeta incorrecta</td>
+  </tr>
+  <tr>
+    <td>5- Test VerificarExistenciaTarjeta</td>
+    <td>1</td>
+    <td>Banco Popular</td>
+    <td>AMERICAN EXPRESS</td>
+    <td>Juan Alberto</td>
+    <td>0000000000000000</td>
+    <td>12</td>
+    <td>88</td>
+    <td>395u</td>
+    <td>La tarjeta de crédito no se encuentra registrada</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>3</td>
+    <td>BBVA</td>
+    <td>VISA</td>
+    <td>Miguel</td>
+    <td>9999999999999999</td>
+    <td>02</td>
+    <td>77</td>
+    <td>1048</td>
+    <td>La tarjeta de crédito no se encuentra registrada</td>
+  </tr>
+  <tr>
+    <td>6- Test VerificarMesExpiracion</td>
+    <td>2</td>
+    <td>Banco Popular</td>
+    <td>AMERICAN EXPRESS</td>
+    <td>José Miguel</td>
+    <td>4545457878121223</td>
+    <td>ax78</td>
+    <td>99</td>
+    <td>283</td>
+    <td>El mes ingresado no es válido</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>3</td>
+    <td>Bancolombia</td>
+    <td>VISA</td>
+    <td>Fernando Salazar</td>
+    <td>1234567890456789</td>    
+    <td>9999</td>
+    <td>25</td>
+    <td>101</td>
+    <td>El mes ingresado no es válido</td>
+  </tr>
+  <tr>
+    <td>7- Test ExistenciaMesExpiracion</td>
+    <td>1</td>
+    <td>Bancolombia</td>
+    <td>DINERS CLUB</td>
+    <td>Nicolás</td>
+    <td>123456789123456</td>
+    <td>02</td>
+    <td>23</td>
+    <td>104</td>
+    <td>El mes ingresado no coincide con los datos registrados</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>3</td>
+    <td>BBVA</td>
+    <td>VISA</td>
+    <td>Miguel</td>
+    <td>123456789012345</td>
+    <td>07</td>
+    <td>23</td>
+    <td>105</td>
+    <td>El mes ingresado no coincide con los datos registrados</td>
+  </tr>
+  <tr>
+    <td>8- Test VerificarAñoExpiracion</td>
+    <td>1</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD</td>
+    <td>Juan Alberto</td>
+    <td>1234567890456789</td>
+    <td>03</td>
+    <td>777</td>
+    <td>101</td>
+    <td>El año ingresado no es válido</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>3</td>
+    <td>Bancolombia</td>
+    <td>DINERS CLUB</td>
+    <td>Nicolás</td>
+    <td>123456789123456</td>
+    <td>01</td>
+    <td>ffffff</td>
     <td></td>
+    <td>El año ingresado no es válido</td>
+  </tr>
+  <tr>
+    <td>9- Test VerificarExistenciaAñoExpiracion</td>
+    <td>1</td>
+    <td>Bancolombia</td>
+    <td>VISA</td>
+    <td>Fernando Salazar</td>
+    <td>1234567890456789</td>
+    <td>01</td>
+    <td>26</td>
+    <td>101</td>
+    <td>El año ingresado no coincide con los datos registrados</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>2</td>
+    <td>Bancolombia</td>
+    <td>VISA</td>
+    <td>Fernando Salazar</td>
+    <td>1234567890456789</td>
+    <td>01</td>
+    <td>17</td>
+    <td>101</td>
+    <td>El año ingresado no coincide con los datos registrados</td>
+  </tr>
+  <tr>
+    <td>10- Test VerificarNumeroSeguridad</td>
+    <td>1</td>
+    <td>Bancolombia</td>
+    <td>DINERS CLUB</td>
+    <td>Nicolás</td>
+    <td>123456789123456</td>
+    <td>01</td>
+    <td>23</td>
+    <td>114</td>
+    <td>El número de seguridad es incorrecto</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>2</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD</td>
+    <td>Juan Alberto</td>
+    <td>1234567890456789</td>
+    <td>03</td>
+    <td>23</td>
+    <td>102313</td>
+    <td>El número de seguridad es incorrecto</td>
+  </tr>
+  <tr>
+    <td>11- Test VerificarTarjeta</td>
+    <td>3</td>
+    <td>BBVA ES UN BANCO</td>
+    <td>VISA</td>
+    <td>Miguel</td>
+    <td>123456789012345</td>
+    <td>01</td>
+    <td>23</td>
+    <td>105</td>
+    <td>La tarjeta de crédito no existe</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD Y AMERICAN EXPRESS</td>
+    <td>Juan Alberto</td>
+    <td>1234567890456789</td>
+    <td>03</td>
+    <td>23</td>
+    <td>102</td>
+    <td>La tarjeta de crédito no existe</td>
+  </tr>
+  <tr>
+    <td>12- Test ValidarCompra</td>
+    <td>2</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD</td>
+    <td>Juan Alberto</td>
+    <td>1234567890456789</td>
+    <td>03</td>
+    <td>23</td>
+    <td>102</td>
+    <td>No hay cupo suficiente en la tarjeta para realizar el pago</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD</td>
+    <td>Juan Alberto</td>
+    <td>1234567890456789</td>
+    <td>03</td>
+    <td>23</td>
+    <td>102</td>
+    <td>No hay cupo suficiente en la tarjeta para realizar el pago</td>
+  </tr>
+  <tr>
+    <td> Test AllCorrect</td>
+    <td>1</td>
+    <td>AV Villas</td>
+    <td>MASTERCARD</td>
+    <td>Juan Alberto</td>
+    <td>1234567890456789</td>
+    <td>03</td>
+    <td>23</td>
+    <td>102</td>
+    <td>Todo correcto</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1</td>
+    <td>Bancolombia</td>
+    <td>VISA</td>
+    <td>Fernando Salazar</td>
+    <td>1234567890456789</td>
+    <td>01</td>
+    <td>25</td>
+    <td>101</td>
+    <td>Todo correcto</td>
   </tr>
 </table>
-asdasd
