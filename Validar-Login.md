@@ -34,7 +34,7 @@ En el método **validarLogin** tenemos las siguientes posibilidades:
        <td>V</td>
     </tr>
     <tr>
-        <td><em>Resultado</em></td>
+        <td><strong>Resultado</strong></td>
        <td>F</td> 
        <td>F</td>
        <td>F</td>
