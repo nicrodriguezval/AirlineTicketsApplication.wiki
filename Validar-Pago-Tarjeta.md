@@ -18,13 +18,11 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>verificarMarcaInternacional</td>
     <td> </td>
     <td>F</td>
-    <td>V</td>
     <td>V</td>
     <td>V</td>
     <td>V</td>
@@ -56,7 +54,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>verificarExistenciaTitular</td>
@@ -64,7 +61,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td> </td>
     <td> </td>
     <td>F</td>
-    <td>V</td>
     <td>V</td>
     <td>V</td>
     <td>V</td>
@@ -94,30 +90,9 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>verificarExistenciaTarjeta</td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td>F</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-    <td>V</td>
-  </tr>
-  <tr>
-    <td>verificarMarcaInternacional</td>
-    <td> </td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -151,7 +126,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>verificarMesExpiracion</td>
@@ -164,7 +138,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td> </td>
     <td> </td>
     <td>F</td>
-    <td>V</td>
     <td>V</td>
     <td>V</td>
     <td>V</td>
@@ -189,7 +162,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>verificarAñoExpiracion</td>
@@ -204,7 +176,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td> </td>
     <td> </td>
     <td>F</td>
-    <td>V</td>
     <td>V</td>
     <td>V</td>
     <td>V</td>
@@ -227,7 +198,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>verificarNumeroSeguridad</td>
@@ -244,7 +214,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td> </td>
     <td> </td>
     <td>F</td>
-    <td>V</td>
     <td>V</td>
     <td>V</td>
   </tr>
@@ -265,7 +234,6 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td></td>
     <td>F</td>
     <td>V</td>
-    <td>V</td>
   </tr>
   <tr>
     <td>validarCompra</td>
@@ -284,11 +252,9 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td></td>
     <td></td>
     <td>F</td>
-    <td>V</td>
   </tr>
   <tr>
     <td><strong>Resultado</strong></td>
-    <td>F</td>
     <td>F</td>
     <td>F</td>
     <td>F</td>
