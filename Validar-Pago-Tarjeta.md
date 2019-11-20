@@ -1,7 +1,4 @@
 En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
-
-***
-
 <table>
   <tr>
     <td>verificarNombreBanco</td>
