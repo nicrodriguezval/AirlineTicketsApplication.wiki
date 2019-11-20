@@ -1,6 +1,6 @@
 En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
 
-<able>
+<table>
   <tr>
     <td>verificarNombreBanco</td>
     <td>F</td>
