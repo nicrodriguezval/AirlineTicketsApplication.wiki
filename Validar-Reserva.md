@@ -22,7 +22,9 @@ En el método **validarReservaVuelta** tenemos las siguientes posibilidades:
     <td>V</td>
   </tr>
 </table>
+
 Así que, con base en **validarReservaVuelta** tenemos las siguientes **Pruebas Funcionales**:
+
 <table>
   <tr>
     <td><strong>Prueba</strong></td>
@@ -111,7 +113,9 @@ En el método **validarReservaIda** tenemos las siguientes posibilidades:
     <td>V</td>
   <tr>
 </table>
+
 Así que, con base en **validarReservaIda** tenemos las siguientes **Pruebas Funcionales**:
+
 <table>
   <tr>
     <td><strong>Prueba</strong></td>
