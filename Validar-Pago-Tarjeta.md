@@ -582,7 +582,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>AV Villas</td>
     <td>MASTERCARD</td>
     <td>Juan Alberto</td>
-    <td>1234567890456789</td>
+    <td>1234567891234567</td>
     <td>03</td>
     <td>23</td>
     <td>102</td>
@@ -594,7 +594,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>AV Villas</td>
     <td>MASTERCARD</td>
     <td>Juan Alberto</td>
-    <td>1234567890456789</td>
+    <td>1234567891234567</td>
     <td>03</td>
     <td>23</td>
     <td>102</td>
@@ -606,7 +606,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>AV Villas</td>
     <td>MASTERCARD</td>
     <td>Juan Alberto</td>
-    <td>1234567890456789</td>
+    <td>1234567891234567</td>
     <td>03</td>
     <td>23</td>
     <td>102</td>
