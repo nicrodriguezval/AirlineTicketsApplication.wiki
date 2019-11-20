@@ -501,7 +501,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>123456789123456</td>
     <td>01</td>
     <td>ffffff</td>
-    <td></td>
+    <td>108</td>
     <td>El año ingresado no es válido</td>
   </tr>
   <tr>
