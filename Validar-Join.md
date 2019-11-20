@@ -159,7 +159,17 @@ En el método **validarJoin** tenemos las siguientes posibilidades:
 Así que, con base en esta función podemos proponer las siguientes **Pruebas Funcionales**:
 <table>
   <tr>
-    <td> </td>
+    <td><strong>Prueba</strong></td>
+    <td><strong>nombre</strong></td>
+    <td><strong>apellido</strong></td>
+    <td><strong>username</strong></td>
+    <td><strong>email</strong></td>
+    <td><strong>password</strong></td>
+    <td><strong>password2</strong></td>
+    <td><strong>Resultado Esperado</strong></td>
+  </tr>
+  <tr>
+    <td>1- Test LongitudNombre</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -179,17 +189,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td>2- Test LongitudApellido</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -209,17 +209,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td>3- Test LongitudUsername</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -239,17 +229,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td>4- Test SintaxisUsername</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -269,17 +249,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td>5- Test EqualUsernames</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -299,17 +269,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td>6- Test VerificarEmail</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -329,7 +289,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
+    <td>7- Test VerificarArroba</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -340,6 +300,76 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
   </tr>
   <tr>
     <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>8- Test EqualEmails</td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>9- Test LongitudPassword</td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>10- Test EqualPassword</td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>11- TestAllCorrect</td>
     <td> </td>
     <td> </td>
     <td> </td>
