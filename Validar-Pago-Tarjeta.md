@@ -153,11 +153,8 @@ En el método **validarPagoTarjeta** tenemos las siguientes posibilidades:
     <td>V</td>
     <td>V</td>
   </tr>
-</table>
-<table>
-  
   <tr>
-    <td>verificarMesExpiracion</td>}
+    <td>verificarMesExpiracion</td>
     <td> </td>
     <td> </td>
     <td> </td>
@@ -314,17 +311,28 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
 
 <table>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td><strong>Prueba</strong></td>
+    <td><strong>Id</strong></td>
+    <td><strong>Nombre banco</strong></td>
+    <td><strong>Marca Int.</strong></td>
+    <td><strong>Nombre titular</strong></td>
+    <td><strong>Número</strong></td>
+    <td><strong>Mes</strong></td>
+    <td><strong>Año</strong></td>
+    <td><strong>Número Seguridad</strong></td>
+    <td><strong>Resultado Esperado</strong></td>
+  </tr>
   <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
 asdasd
