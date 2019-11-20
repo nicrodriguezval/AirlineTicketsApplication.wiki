@@ -1,12 +1,44 @@
-Casos de prueba para validar login
+En el método **validarLogin** tenemos las siguientes posibilidades:
 
 <table>
     <tr>
-        <td>Foo</td>
-       <td>Foo</td>
+        <td>verificarLongitudUsername</td>
+       <td>F</td>
+       <td>V</td>
+       <td>V</td>
+       <td>V</td>
+       <td>V</td>
     </tr>
     <tr>
-        <td>Foo</td>
-        <td>Foo</td>
+        <td>verificarLongitudPassword</td>
+       <td> </td> 
+       <td>F</td>
+       <td>V</td>
+       <td>V</td>
+       <td>V</td>
+    </tr>
+    <tr>
+        <td>verificarContrasenia</td>
+       <td> </td> 
+       <td> </td>
+       <td>F</td>
+       <td>V</td>
+       <td>V</td>
+    </tr>
+    <tr>
+        <td>cuentaExistente</td>
+       <td> </td> 
+       <td> </td>
+       <td> </td>
+       <td>F</td>
+       <td>V</td>
+    </tr>
+    <tr>
+        <td>**Resultado**</td>
+       <td>F</td> 
+       <td>F</td>
+       <td>F</td>
+       <td>F</td>
+       <td>V</td>
     </tr>
 </table>
