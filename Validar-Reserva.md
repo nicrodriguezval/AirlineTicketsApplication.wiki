@@ -69,8 +69,11 @@ Así que, con base en **validarReservaVuelta** tenemos las siguientes **Pruebas 
     <td>Todo Correcto</td>
   </tr>
 </table>
+
 ## Método validarReservaIda
+
 En el método **validarReservaIda** tenemos las siguientes posibilidades:
+
 <table>
   <tr>
     <td>verificarOrigenSelected</td>
