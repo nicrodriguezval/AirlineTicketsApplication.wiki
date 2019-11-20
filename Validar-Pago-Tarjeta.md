@@ -321,6 +321,6 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td><td>
   </tr>
 </table>
