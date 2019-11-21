@@ -601,7 +601,7 @@ Así que, con base en esta función podemos proponer las siguientes **Pruebas Fu
     <td>No hay cupo suficiente en la tarjeta para realizar el pago</td>
   </tr>
   <tr>
-    <td> Test AllCorrect</td>
+    <td>13- Test AllCorrect</td>
     <td>1</td>
     <td>AV Villas</td>
     <td>MASTERCARD</td>
