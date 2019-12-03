@@ -5,4 +5,5 @@
 * [[Validar Join]]
 * [[Validar Reserva]]
 * [[Validar Pago Tarjeta]]
+* [[Validar Pago Puntos]]
 ## [[Referencias]]
