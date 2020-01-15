@@ -1,0 +1,66 @@
+Para comenzar, los vuelos almacenados en la base de datos de la aplicación serán a lo largo del mes de marzo de el año 2020. También vendrán dados en intervalos de 30 minutos por tres horas, en la mañana (6:00 a 9:00 am), la tarde (11:00 a 2:00 pm) y en la noche (7:00 a 10:00 pm). Para cada vuelo se asignará uno de vuelta, 15 días después del vuelo de ida. Se asignará un precio por día y un multiplicador que afecte los precios dependiendo de la hora.
+
+Los precios de los vuelos para el mes de marzo, tomados de [Avianca](), son:
+
+<table>
+  <tr>
+    <td>Día</td>
+    <td>BOG-MED</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
