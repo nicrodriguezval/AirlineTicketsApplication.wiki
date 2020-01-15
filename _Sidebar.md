@@ -6,4 +6,7 @@
 * [[Validar Reserva]]
 * [[Validar Pago Tarjeta]]
 * [[Validar Pago Puntos]]
+## [[Datos Inicialización]]
+* [[Vuelos]]
+* [[Tarjetas]]
 ## [[Referencias]]
