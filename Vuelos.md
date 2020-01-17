@@ -17,17 +17,10 @@ Se van a programar vuelos nacionales como al exterior, cada uno con 5 ciudades p
 - Tokio (HND - Aeropuerto Internacional de Haneda)
 - Roma (FCO - Aeropuerto Leonardo da Vinci)
 
-Para facilidad de la base de datos de la aplicación, el código de los aeropuertos será las primeras tres letras de la ciudad (Bogotá - BOG, Cali - CAL, etc...).
+Para facilidad de la base de datos de la aplicación, el código de los aeropuertos será las primeras tres letras de la ciudad (Bogotá - BOG, Cali - CAL, Nueva York - NUE, etc...).
 
 Entonces, los vuelos programados serían:
-- BOG-MED (01-10/03/2020, MED-BOG 05-15/03/2020)
-- BOG-CAL (01-10/04/2020, CAL-BOG 05-15/04/2020)
-- BOG-BAR BAR-BOG
-- BOG-LET LET-BOG
-- BOG-SAN SAN-BOG
-- 
-- MED-CAL CAL-MED
-- CAL-BAR BAR-CAL
+
 <table>
   <tr>
     <td>Vuelos</td>
@@ -1002,7 +995,7 @@ Entonces, los vuelos programados serían:
 
 </table>
 
-De esta forma, para aproximar los precios de la clase turista y ejecutiva, estos son sacados de [Avianca]() y de [Google Flights](), y convertidos a dólares. La primera clase (que no se ofrece actualmente en Colombia) será 4 veces la clase turista. Las millas serán sacadas de [este sitio](), quedando de la siguiente manera:
+De esta forma, para aproximar los precios de la clase turista y ejecutiva, estos son sacados de [Google Flights](https://www.google.com/flights?hl=es#flt=/m/01dzyc..2020-02-02*./m/01dzyc.2020-02-06;c:COP;e:1;ls:1w;sd:0;t:h), y convertidos a dólares. La primera clase (que no se ofrece actualmente en Colombia) será 4 veces la clase turista. Las millas serán sacadas de [este sitio](https://www.distancecalculator.net/), quedando de la siguiente manera:
 
 <table>
   <tr>
