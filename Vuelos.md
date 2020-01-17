@@ -1182,16 +1182,16 @@ De esta forma, para aproximar los precios de la clase turista y ejecutiva, estos
   </tr>
   <tr>
     <td>CAL-TOK</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>1210</td>
+    <td>3700</td>
+    <td>12000</td>
     <td>8852</td>
   </tr>
   <tr>
     <td>CAL-ROM</td>
-    <td>1210</td>
-    <td>3700</td>
-    <td>12000</td>
+    <td>637</td>
+    <td>2150</td>
+    <td>7700</td>
     <td>6005</td>
   </tr>
   <tr>
