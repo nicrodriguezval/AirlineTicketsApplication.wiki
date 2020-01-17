@@ -1,8 +1,9 @@
-Para comenzar, los vuelos almacenados en la base de datos de la aplicación serán a lo largo del mes de marzo de el año 2020. También vendrán dados en intervalos de 30 minutos por tres horas, en la mañana (6:00 a 9:00 am), la tarde (11:00 a 2:00 pm) y en la noche (7:00 a 10:00 pm). Para cada vuelo se asignará uno de vuelta, 15 días después del vuelo de ida. Se asignará un precio por día y un multiplicador que afecte los precios dependiendo de la hora.
+Para comenzar, los vuelos almacenados en la base de datos de la aplicación serán desde del mes de marzo de el año 2020. También vendrán dados en intervalos de 30 minutos por tres horas, en la mañana (5:00 a 8:00 am), la tarde (11:00 a 2:00 pm) y en la noche (6:00 a 9:00 pm). Los vuelos de vuelta serán programados 5 días después de los de ida.
 
-Se van a programar vuelos nacionales como al exterior, todos salen o llegan a Bogotá, cada uno con 5 ciudades para los viajes de ida y vuelta.
+Se van a programar vuelos nacionales como al exterior, cada uno con 5 ciudades para los viajes de ida y vuelta.
 
 **Ciudades para Vuelos Nacionales**
+- Bogotá (BOG - Aeropuerto Internacional El Dorado)
 - Medellín (MDE - Aeropuerto José María Córdova)
 - Cali (CLO - Aeropuerto Alfonso Bonilla Aragón)
 - Barranquilla (BAQ - Aeropuerto Ernesto Cortissoz)
@@ -18,294 +19,1382 @@ Se van a programar vuelos nacionales como al exterior, todos salen o llegan a Bo
 
 Para facilidad de la base de datos de la aplicación, el código de los aeropuertos será las primeras tres letras de la ciudad (Bogotá - BOG, Cali - CAL, etc...).
 
-Se aproximarán las variaciones en las reservas reales subiendo los precios los fines de semana, y se fijarán los precios de los vuelos más baratos para el mes de marzo y hasta el 15 de abril (para los vuelos de vuelta) [convertidos en dólares](https://www.google.com/search?q=COP+to+USD&rlz=1C1EJFC_enCO807CO807&oq=COP+to+USD&aqs=chrome..69i57.3125j0j1&sourceid=chrome&ie=UTF-8), tomados de [Avianca](https://www.avianca.com/co/es/?gclid=EAIaIQobChMI9N32y8yG5wIVoINaBR1IHwTNEAAYASAAEgIA5PD_BwE&gclsrc=aw.ds) y consultados el 15 de enero de 2020:
+Entonces, los vuelos programados serían:
+- BOG-MED (01-10/03/2020, MED-BOG 05-15/03/2020)
+- BOG-CAL (01-10/04/2020, CAL-BOG 05-15/04/2020)
+- BOG-BAR BAR-BOG
+- BOG-LET LET-BOG
+- BOG-SAN SAN-BOG
+- 
+- MED-CAL CAL-MED
+- CAL-BAR BAR-CAL
+<table>
+  <tr>
+    <td>Vuelos</td>
+    <td>Marzo/20</td>
+    <td>Abril/20</td>
+    <td>Mayo/20</td>
+    <td>Junio/20</td>
+    <td>Julio/20</td>
+    <td>Agosto/20</td>
+    <td>Septiembre/20</td>
+    <td>Octubre/20</td>
+    <td>Noviembre/20</td>
+    <td>Diciembre/20</td>
+    <td>Enero/21</td>
+    <td>Febrero/21</td>
+    <td>Marzo/21</td>
+    <td>Abril/21</td>
+  </tr>
+  <tr>
+    <td>BOG-MED</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-CAL</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-BAR</td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-LET</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-SAN</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-MAD</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-NUE</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BOG-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  
+  <tr>
+    <td>MED-CAL</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-BAR</td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-LET</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-SAN</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-MAD</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-NUE</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MED-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+
+
+  <tr>
+    <td>CAL-BAR</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-LET</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-SAN</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-MAD</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-NUE</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CAL-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+  </tr>  
+
+
+  <tr>
+    <td>BAR-LET</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BAR-SAN</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BAR-MAD</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BAR-NUE</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BAR-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BAR-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>BAR-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+  </tr>  
+
+
+  <tr>
+    <td>LET-SAN</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>LET-MAD</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>LET-NUE</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>LET-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>LET-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>LET-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+  </tr>
+
+  
+  <tr>
+    <td>SAN-MAD</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>SAN-NUE</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>SAN-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>SAN-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>SAN-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+  </tr>
+
+  
+  <tr>
+    <td>MAD-NUE</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MAD-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MAD-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>MAD-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+
+
+  <tr>
+    <td>NUE-CIU</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>NUE-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>NUE-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  
+  <tr>
+    <td>CIU-TOK</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+  <tr>
+    <td>CIU-ROM</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+
+
+  <tr>
+    <td>TOK-ROM</td>
+    <td></td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+
+</table>
+
+De esta forma, para aproximar los precios de la clase turista y ejecutiva, estos son sacados de [Avianca]() y de [Google Flights](), y convertidos a dólares. La primera clase (que no se ofrece actualmente en Colombia) será 4 veces la clase turista. Las millas serán sacadas de [este sitio](), quedando de la siguiente manera:
 
 <table>
   <tr>
     <td>Vuelo</td>
-    <td>Marzo día normal</td>
-    <td>Marzo fin de semana</td>
-    <td>Abril día normal</td>
-    <td>Abril fin de semana</td>
+    <td>Pasaje Turista</td>
+    <td>Pasaje Ejecutivo</td>
+    <td>Pasaje Primera Clase</td>
+    <td>Millas</td>
   </tr>
   <tr>
-    <td>BOG-MED (Económica)</td>
-    <td>27.51</td>
-    <td>32.47</td>
-    <td>27.51</td>
-    <td>77.21</td>
+    <td>BOG-MED</td>
+    <td>22</td>
+    <td>67</td>
+    <td>22*4</td>
+    <td>153</td>
   </tr>
   <tr>
-    <td>BOG-MED (Ejecutiva)</td>
-    <td>67.34</td>
-    <td>73.66</td>
-    <td>67.34</td>
-    <td>179.41</td>
+    <td>BOG-CAL</td>
+    <td>30</td>
+    <td>86</td>
+    <td>30*4</td>
+    <td>187</td>
   </tr>
   <tr>
-    <td>MED-BOG (Económica)</td>
-    <td>27.48</td>
-    <td>27.70</td>
-    <td>27.48</td>
-    <td>73.85</td>
+    <td>BOG-BAR</td>
+    <td>30</td>
+    <td>83</td>
+    <td>30*4</td>
+    <td>442</td>
   </tr>
   <tr>
-    <td>MED-BOG (Ejecutiva)</td>
-    <td>67.31</td>
-    <td>69.26</td>
-    <td>67.31</td>
-    <td>161.32</td>
+    <td>BOG-LET</td>
+    <td>56</td>
+    <td>103</td>
+    <td>56*4</td>
+    <td>673</td>
   </tr>
   <tr>
-    <td>BOG-CAL (Económica)</td>
-    <td>37.69</td>
-    <td>37.69</td>
-    <td>37.69</td>
-    <td>37.69</td>
+    <td>BOG-SAN</td>
+    <td>39</td>
+    <td>113</td>
+    <td>39*4</td>
+    <td>752</td>
   </tr>
   <tr>
-    <td>BOG-CAL (Ejecutiva)</td>
-    <td>85.95</td>
-    <td>85.95</td>
-    <td>85.95</td>
-    <td>85.95</td>
+    <td>BOG-MAD</td>
+    <td>434</td>
+    <td>2143</td>
+    <td>7251</td>
+    <td>4975</td>
   </tr>
   <tr>
-    <td>CAL-BOG (Económica)</td>
-    <td>37.72</td>
-    <td>37.72</td>
-    <td>37.72</td>
-    <td>38.06</td>
+    <td>BOG-NUE</td>
+    <td>248</td>
+    <td>840</td>
+    <td>1285</td>
+    <td>2486</td>
   </tr>
   <tr>
-    <td>CAL-BOG (Ejecutiva)</td>
-    <td>85.98</td>
-    <td>85.98</td>
-    <td>85.98</td>
-    <td>87.23</td>
+    <td>BOG-CIU</td>
+    <td>145</td>
+    <td>328</td>
+    <td>145*4</td>
+    <td>1969</td>
   </tr>
   <tr>
-    <td>BOG-BAR (Económica)</td>
-    <td>40.69</td> 
-    <td>45.25</td>
-    <td>40.69</td>
-    <td>43.27</td>
+    <td>BOG-TOK</td>
+    <td>1253</td>
+    <td>3733</td>
+    <td>10500</td>
+    <td>8883</td>
   </tr>
   <tr>
-    <td>BOG-BAR (Ejecutiva)</td>
-    <td>83.35</td>
-    <td>92.68</td>
-    <td>83.35</td>
-    <td>87.72</td>
+    <td>BOG-ROM</td>
+    <td>569</td>
+    <td>2100</td>
+    <td>7400</td>
+    <td>5821</td>
   </tr>
   <tr>
-    <td>BAR-BOG (Económica)</td>
-    <td>41.60</td>
-    <td>63.15</td>
-    <td>41.60</td>
-    <td>65.95</td>
+    <td>MED-CAL</td>
+    <td>36</td>
+    <td>99</td>
+    <td>36*4</td>
+    <td>204</td>
   </tr>
   <tr>
-    <td>BAR-BOG (Ejecutiva)</td>
-    <td>84.26</td>
-    <td>127.90</td>
-    <td>84.26</td>
-    <td>133.58</td>
+    <td>MED-BAR</td>
+    <td>30</td>
+    <td>79</td>
+    <td>30*4</td>
+    <td>330</td>
   </tr>
   <tr>
-    <td>BOG-LET (Económica)</td>
-    <td>70.35</td> 
-    <td>77.96</td>
-    <td>70.35</td>
-    <td>108.69</td>
+    <td>MED-LET</td>
+    <td>83</td>
+    <td>125</td>
+    <td>83*4</td>
+    <td>820</td>
   </tr>
   <tr>
-    <td>BOG-LET (Ejecutiva)</td>
-    <td>103.52</td>
-    <td>114.71</td>
-    <td>103.52</td>
-    <td>159.93</td>
+    <td>MED-SAN</td>
+    <td>43</td>
+    <td>124</td>
+    <td>43*4</td>
+    <td>604</td>
   </tr>
   <tr>
-    <td>LET-BOG (Económica)</td>
-    <td>70.29</td>
-    <td>77.90</td>
-    <td>70.29</td>
-    <td>92.50</td>
+    <td>MED-MAD</td>
+    <td>467</td>
+    <td>2050</td>
+    <td>7900</td>
+    <td>4984</td>
   </tr>
   <tr>
-    <td>LET-BOG (Ejecutiva)</td>
-    <td>103.46</td>
-    <td>114.66</td>
-    <td>103.46</td>
-    <td>136.15</td>
+    <td>MED-NUE</td>
+    <td>290</td>
+    <td>710</td>
+    <td>1700</td>
+    <td>2382</td>
   </tr>
   <tr>
-    <td>BOG-SAN (Económica)</td>
-    <td></td> 
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>MED-CIU</td>
+    <td>315</td>
+    <td>740</td>
+    <td>315*4</td>
+    <td>1825</td>
   </tr>
   <tr>
-    <td>BOG-SAN (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>MED-TOK</td>
+    <td>1224</td>
+    <td>3709</td>
+    <td>10500</td>
+    <td>8736</td>
   </tr>
   <tr>
-    <td>SAN-BOG (Económica)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>MED-ROM</td>
+    <td>636</td>
+    <td>2200</td>
+    <td>7100</td>
+    <td>5828</td>
   </tr>
   <tr>
-    <td>SAN-BOG (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-BAR</td>
+    <td>50</td>
+    <td>100</td>
+    <td>50*4</td>
+    <td>532</td>
   </tr>
   <tr>
-    <td>BOG-MAD (Económica)</td>
-    <td></td> 
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-LET</td>
+    <td>85</td>
+    <td>135</td>
+    <td>85*4</td>
+    <td>697</td>
   </tr>
   <tr>
-    <td>BOG-MAD (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-SAN</td>
+    <td>37</td>
+    <td>124</td>
+    <td>37*4</td>
+    <td>722</td>
   </tr>
   <tr>
-    <td>MAD-BOG (Económica)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-MAD</td>
+    <td>509</td>
+    <td>2075</td>
+    <td>7400</td>
+    <td>5160</td>
   </tr>
   <tr>
-    <td>MAD-BOG (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-NUE</td>
+    <td>375</td>
+    <td>691</td>
+    <td>1279</td>
+    <td>2578</td>
   </tr>
   <tr>
-    <td>BOG-NUE (Económica)</td>
-    <td></td> 
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-CIU</td>
+    <td>335</td>
+    <td>816</td>
+    <td>335*4</td>
+    <td>1881</td>
   </tr>
   <tr>
-    <td>BOG-NUE (Ejecutiva)</td>
+    <td>CAL-TOK</td>
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>8852</td>
   </tr>
   <tr>
-    <td>NUE-BOG (Económica)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>CAL-ROM</td>
+    <td>1210</td>
+    <td>3700</td>
+    <td>12000</td>
+    <td>6005</td>
   </tr>
   <tr>
-    <td>NUE-BOG (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-LET</td>
+    <td>93</td>
+    <td>135</td>
+    <td>93*4</td>
+    <td>1102</td>
   </tr>
   <tr>
-    <td>BOG-CIU (Económica)</td>
-    <td></td> 
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-SAN</td>
+    <td>80</td>
+    <td>119</td>
+    <td>80*4</td>
+    <td>479</td>
   </tr>
   <tr>
-    <td>BOG-CIU (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-MAD</td>
+    <td>481</td>
+    <td>2138</td>
+    <td>8300</td>
+    <td>4733</td>
   </tr>
   <tr>
-    <td>CIU-BOG (Económica)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-NUE</td>
+    <td>435</td>
+    <td>860</td>
+    <td>960</td>
+    <td>2052</td>
   </tr>
   <tr>
-    <td>CIU-BOG (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-CIU</td>
+    <td>320</td>
+    <td>816</td>
+    <td>2167</td>
+    <td>1976</td>
   </tr>
   <tr>
-    <td>BOG-TOK (Económica)</td>
-    <td></td> 
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-TOK</td>
+    <td>1327</td>
+    <td>3706</td>
+    <td>12000</td>
+    <td>8496</td>
   </tr>
   <tr>
-    <td>BOG-TOK (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>BAR-ROM</td>
+    <td>667</td>
+    <td>2150</td>
+    <td>8700</td>
+    <td>5571</td>
   </tr>
   <tr>
-    <td>TOK-BOG (Económica)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>LET-SAN</td>
+    <td>88</td>
+    <td>118</td>
+    <td>88*4</td>
+    <td>1412</td>
   </tr>
   <tr>
-    <td>TOK-BOG (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>LET-MAD</td>
+    <td>469</td>
+    <td>1812</td>
+    <td>9660</td>
+    <td>5180</td>
   </tr>
   <tr>
-    <td>BOG-ROM (Económica)</td>
-    <td></td> 
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>LET-NUE</td>
+    <td>390</td>
+    <td>738</td>
+    <td>390*4</td>
+    <td>3112</td>
   </tr>
   <tr>
-    <td>BOG-ROM (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>LET-CIU</td>
+    <td>316</td>
+    <td>736</td>
+    <td>316*4</td>
+    <td>2568</td>
   </tr>
   <tr>
-    <td>ROM-BOG (Económica)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>LET-TOK</td>
+    <td>1180</td>
+    <td>4037</td>
+    <td>12479</td>
+    <td>9548</td>
   </tr>
   <tr>
-    <td>ROM-BOG (Ejecutiva)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>LET-ROM</td>
+    <td>583</td>
+    <td>1895</td>
+    <td>9259</td>
+    <td>6021</td>
+  </tr>
+  <tr>
+    <td>SAN-MAD</td>
+    <td>485</td>
+    <td>1850</td>
+    <td>7800</td>
+    <td>4982</td>
+  </tr>
+  <tr>
+    <td>SAN-NUE</td>
+    <td>400</td>
+    <td>761</td>
+    <td>1600</td>
+    <td>2509</td>
+  </tr>
+  <tr>
+    <td>SAN-CIU</td>
+    <td>370</td>
+    <td>637</td>
+    <td>370*4</td>
+    <td>1978</td>
+  </tr>
+  <tr>
+    <td>SAN-TOK</td>
+    <td>1036</td>
+    <td>4034</td>
+    <td>12399</td>
+    <td>8138</td>
+  </tr>
+  <tr>
+    <td>SAN-ROM</td>
+    <td>620</td>
+    <td>1889</td>
+    <td>7876</td>
+    <td>5849</td>
+  </tr>
+  <tr>
+    <td>MAD-NUE</td>
+    <td>156</td>
+    <td>1024</td>
+    <td>5123</td>
+    <td>2774</td>
+  </tr>
+  <tr>
+    <td>MAD-CIU</td>
+    <td>392</td>
+    <td>1900</td>
+    <td>6120</td>
+    <td>5628</td>
+  </tr>
+  <tr>
+    <td>MAD-TOK</td>
+    <td>405</td>
+    <td>1583</td>
+    <td>3982</td>
+    <td>6686</td>
+  </tr>
+  <tr>
+    <td>MAD-ROM</td>
+    <td>39</td>
+    <td>324</td>
+    <td>39*4</td>
+    <td>847</td>
+  </tr>
+  <tr>
+    <td>NUE-CIU</td>
+    <td>150</td>
+    <td>323</td>
+    <td>463</td>
+    <td>2087</td>
+  </tr>
+  <tr>
+    <td>NUE-TOK</td>
+    <td>530</td>
+    <td>2317</td>
+    <td>2317</td>
+    <td>6736</td>
+  </tr>
+  <tr>
+    <td>NUE-ROM</td>
+    <td>183</td>
+    <td>1300</td>
+    <td>7600</td>
+    <td>4279</td>
+  </tr>
+  <tr>
+    <td>CIU-TOK</td>
+    <td>630</td>
+    <td>3300</td>
+    <td>7086</td>
+    <td>7018</td>
+  </tr>
+  <tr>
+    <td>CIU-ROM</td>
+    <td>432</td>
+    <td>3706</td>
+    <td>5900</td>
+    <td>6359</td>
+  </tr>
+  <tr>
+    <td>TOK-ROM</td>
+    <td>489</td>
+    <td>1522</td>
+    <td>4879</td>
+    <td>6125</td>
   </tr>
 </table>
