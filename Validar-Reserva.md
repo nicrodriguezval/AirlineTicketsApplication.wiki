@@ -46,26 +46,26 @@ Así que, con base en **validarReservaVuelta** tenemos las siguientes **Pruebas 
   </tr>
   <tr>
     <td>2- Test HoraExisteVuelta</td>
-    <td>01/12/2019</td>
+    <td>03/05/2020</td>
     <td>as:df</td>
     <td>Hora de vuelo inválida. Por favor escoja una de las opciones</td>
   </tr>
   <tr>
     <td></td>
-    <td>15/01/2020</td>
+    <td>07/02/2021</td>
     <td>25:2d</td>
     <td>Hora de vuelo inválida. Por favor escoja una de las opciones</td>
   </tr>
   <tr>
     <td>3- Test AllCorrectVuelta</td>
-    <td>15/12/2019</td>
+    <td>10/12/2020</td>
     <td>11:00</td>
     <td>Todo Correcto</td>
   </tr>
   <tr>
     <td></td>
-    <td>01/1/2020</td>
-    <td>14:00</td>
+    <td>02/03/2021</td>
+    <td>18:00</td>
     <td>Todo Correcto</td>
   </tr>
 </table>
@@ -170,7 +170,7 @@ Así que, con base en **validarReservaIda** tenemos las siguientes **Pruebas Fun
   </tr>
   <tr>
     <td></td>
-    <td>Bucaramanga</td>
+    <td>Tokio</td>
     <td>Cali</td>
     <td>00/00/0000</td>
     <td>12:00</td>
@@ -179,33 +179,33 @@ Así que, con base en **validarReservaIda** tenemos las siguientes **Pruebas Fun
   <tr>
     <td>7- Test HoraExisteIda</td>
     <td>Cali</td>
-    <td>Bucaramanga</td>
-    <td>01/12/2019</td>
+    <td>San Andrés</td>
+    <td>01/09/2020</td>
     <td>99:00</td>
     <td>Hora de vuelo inválida. Por favor escoja una de las opciones</td>
   </tr>
   <tr>
     <td></td>
-    <td>Miami</td>
+    <td>Roma</td>
     <td>Madrid</td>
-    <td>15/01/2020</td>
+    <td>07/01/2021</td>
     <td>25:25</td>
     <td>Hora de vuelo inválida. Por favor escoja una de las opciones</td>
   </tr>
   <tr>
     <td>8- Test AllCorrectIda</td>
     <td>Madrid</td>
-    <td>Miami</td>
-    <td>30/12/2019</td>
-    <td>3:00</td>
+    <td>Leticia</td>
+    <td>08/12/2020</td>
+    <td>12:00</td>
     <td>Todo Correcto</td>
   </tr>
   <tr>
     <td></td>
     <td>Medellín</td>
     <td>Bogotá</td>
-    <td>05/1/2020</td>
-    <td>5:00</td>
+    <td>05/03/2020</td>
+    <td>19:00</td>
     <td>Todo Correcto</td>
   </tr>
 </table>
